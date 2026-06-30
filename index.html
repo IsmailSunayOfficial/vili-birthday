@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Честит (закъснял) рожден ден, Вили! 🎈</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="confetti-canvas"></canvas>
+
+<div class="pasta-overlay" id="pasta-overlay" onclick="this.classList.remove('show')">
+    <img src="assets/suprise.gif" alt="Изненада" class="pasta-gif">
+</div>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none;">
+    <div class="balloons">🎈🎂🎈</div>
+    <div class="eyebrow">27 години стил</div>
+    <h1>Честит <span>(вече малко закъснял)</span><br>рожден ден, Вили!</h1>
+    <p class="sub">Официално най-дълго чаканото честитяване в историята на офиса. Но пък с пълно сърце — и с малка изненада накрая. 💛</p>
+    <div class="scroll-hint">↓ скролни надолу, има обяснение ↓</div>
+  </section>
+
+  <!-- APOLOGY -->
+  <section>
+    <span class="label">Документ №1</span>
+    <h2>Извинителна бележка</h2>
+    <div class="apology-card">
+      <p class="apology-text" id="typed-text"></p>
+      <p class="signature" id="sig-line">— Колегите и колежките, между две заседания и три отпуски</p>
+    </div>
+  </section>
+
+  <!-- JOKES -->
+  <section>
+    <span class="label">Документ №2</span>
+    <h2>Често задавани въпроси за закъснението</h2>
+    <div class="joke-list" id="joke-list"></div>
+  </section>
+
+  <!-- ENVELOPE -->
+  <section class="envelope-zone">
+    <span class="label">Документ №4 (най-важният)</span>
+    <h2>А сега... истинският подарък 🎁</h2>
+    <p style="color:#cdbfe0; font-weight:600; max-width:480px; margin:0 auto;">
+      Натисни плика. Той знае повече, отколкото показва.
+    </p>
+    <div class="envelope-stage">
+      <div class="envelope" id="envelope" onclick="openEnvelope()">
+        <div class="env-body"></div>
+        <div class="env-heart">💌</div>
+        <div class="env-flap"></div>
+      </div>
+      <div class="env-hint">👆 натисни тук</div>
+      <div class="clue-card" id="clue-card">
+        <span class="clue-label">Намери истинския плик</span>
+        <p id="clue-text">Подаръкът се намира срещу бюрото на Исо, отлявата страна до закачалката — там има шкаф. Зад този шкаф, на администрацията, в бюрото на принтера, на скан мястото.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="stamp">🥳</div>
+    Честит рожден ден, Вили! С обич (и леко закъснение) от целия екип.
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
